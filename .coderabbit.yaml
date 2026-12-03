@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Org defaults live in insight-software-dev/coderabbit.
+# Automatic reviews are off in this repo (docs/tools, not product code).
+# Ask for one on a PR with `@coderabbitai review`.
+inheritance: true
+reviews:
+  auto_review:
+    enabled: false
